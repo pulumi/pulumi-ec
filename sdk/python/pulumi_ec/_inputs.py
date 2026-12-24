@@ -8482,15 +8482,15 @@ class SnapshotRepositoryS3Args:
 
 
 class GetDeploymentsApmArgsDict(TypedDict):
-    healthy: NotRequired[_builtins.str]
+    healthy: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Overall health status of the resource instances.
     """
-    status: NotRequired[_builtins.str]
+    status: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
     """
-    version: NotRequired[_builtins.str]
+    version: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Elastic stack version.
     """
@@ -8498,13 +8498,13 @@ class GetDeploymentsApmArgsDict(TypedDict):
 @pulumi.input_type
 class GetDeploymentsApmArgs:
     def __init__(__self__, *,
-                 healthy: Optional[_builtins.str] = None,
-                 status: Optional[_builtins.str] = None,
-                 version: Optional[_builtins.str] = None):
+                 healthy: pulumi.Input[Optional[_builtins.str]] = None,
+                 status: pulumi.Input[Optional[_builtins.str]] = None,
+                 version: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str healthy: Overall health status of the resource instances.
-        :param _builtins.str status: Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
-        :param _builtins.str version: Elastic stack version.
+        :param pulumi.Input[_builtins.str] healthy: Overall health status of the resource instances.
+        :param pulumi.Input[_builtins.str] status: Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
+        :param pulumi.Input[_builtins.str] version: Elastic stack version.
         """
         if healthy is not None:
             pulumi.set(__self__, "healthy", healthy)
@@ -8515,51 +8515,51 @@ class GetDeploymentsApmArgs:
 
     @_builtins.property
     @pulumi.getter
-    def healthy(self) -> Optional[_builtins.str]:
+    def healthy(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Overall health status of the resource instances.
         """
         return pulumi.get(self, "healthy")
 
     @healthy.setter
-    def healthy(self, value: Optional[_builtins.str]):
+    def healthy(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "healthy", value)
 
     @_builtins.property
     @pulumi.getter
-    def status(self) -> Optional[_builtins.str]:
+    def status(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
         """
         return pulumi.get(self, "status")
 
     @status.setter
-    def status(self, value: Optional[_builtins.str]):
+    def status(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "status", value)
 
     @_builtins.property
     @pulumi.getter
-    def version(self) -> Optional[_builtins.str]:
+    def version(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Elastic stack version.
         """
         return pulumi.get(self, "version")
 
     @version.setter
-    def version(self, value: Optional[_builtins.str]):
+    def version(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "version", value)
 
 
 class GetDeploymentsElasticsearchArgsDict(TypedDict):
-    healthy: NotRequired[_builtins.str]
+    healthy: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Overall health status of the resource instances.
     """
-    status: NotRequired[_builtins.str]
+    status: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
     """
-    version: NotRequired[_builtins.str]
+    version: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Elastic stack version.
     """
@@ -8567,13 +8567,13 @@ class GetDeploymentsElasticsearchArgsDict(TypedDict):
 @pulumi.input_type
 class GetDeploymentsElasticsearchArgs:
     def __init__(__self__, *,
-                 healthy: Optional[_builtins.str] = None,
-                 status: Optional[_builtins.str] = None,
-                 version: Optional[_builtins.str] = None):
+                 healthy: pulumi.Input[Optional[_builtins.str]] = None,
+                 status: pulumi.Input[Optional[_builtins.str]] = None,
+                 version: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str healthy: Overall health status of the resource instances.
-        :param _builtins.str status: Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
-        :param _builtins.str version: Elastic stack version.
+        :param pulumi.Input[_builtins.str] healthy: Overall health status of the resource instances.
+        :param pulumi.Input[_builtins.str] status: Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
+        :param pulumi.Input[_builtins.str] version: Elastic stack version.
         """
         if healthy is not None:
             pulumi.set(__self__, "healthy", healthy)
@@ -8584,51 +8584,51 @@ class GetDeploymentsElasticsearchArgs:
 
     @_builtins.property
     @pulumi.getter
-    def healthy(self) -> Optional[_builtins.str]:
+    def healthy(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Overall health status of the resource instances.
         """
         return pulumi.get(self, "healthy")
 
     @healthy.setter
-    def healthy(self, value: Optional[_builtins.str]):
+    def healthy(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "healthy", value)
 
     @_builtins.property
     @pulumi.getter
-    def status(self) -> Optional[_builtins.str]:
+    def status(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
         """
         return pulumi.get(self, "status")
 
     @status.setter
-    def status(self, value: Optional[_builtins.str]):
+    def status(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "status", value)
 
     @_builtins.property
     @pulumi.getter
-    def version(self) -> Optional[_builtins.str]:
+    def version(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Elastic stack version.
         """
         return pulumi.get(self, "version")
 
     @version.setter
-    def version(self, value: Optional[_builtins.str]):
+    def version(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "version", value)
 
 
 class GetDeploymentsEnterpriseSearchArgsDict(TypedDict):
-    healthy: NotRequired[_builtins.str]
+    healthy: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Overall health status of the resource instances.
     """
-    status: NotRequired[_builtins.str]
+    status: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
     """
-    version: NotRequired[_builtins.str]
+    version: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Elastic stack version.
     """
@@ -8636,13 +8636,13 @@ class GetDeploymentsEnterpriseSearchArgsDict(TypedDict):
 @pulumi.input_type
 class GetDeploymentsEnterpriseSearchArgs:
     def __init__(__self__, *,
-                 healthy: Optional[_builtins.str] = None,
-                 status: Optional[_builtins.str] = None,
-                 version: Optional[_builtins.str] = None):
+                 healthy: pulumi.Input[Optional[_builtins.str]] = None,
+                 status: pulumi.Input[Optional[_builtins.str]] = None,
+                 version: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str healthy: Overall health status of the resource instances.
-        :param _builtins.str status: Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
-        :param _builtins.str version: Elastic stack version.
+        :param pulumi.Input[_builtins.str] healthy: Overall health status of the resource instances.
+        :param pulumi.Input[_builtins.str] status: Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
+        :param pulumi.Input[_builtins.str] version: Elastic stack version.
         """
         if healthy is not None:
             pulumi.set(__self__, "healthy", healthy)
@@ -8653,51 +8653,51 @@ class GetDeploymentsEnterpriseSearchArgs:
 
     @_builtins.property
     @pulumi.getter
-    def healthy(self) -> Optional[_builtins.str]:
+    def healthy(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Overall health status of the resource instances.
         """
         return pulumi.get(self, "healthy")
 
     @healthy.setter
-    def healthy(self, value: Optional[_builtins.str]):
+    def healthy(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "healthy", value)
 
     @_builtins.property
     @pulumi.getter
-    def status(self) -> Optional[_builtins.str]:
+    def status(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
         """
         return pulumi.get(self, "status")
 
     @status.setter
-    def status(self, value: Optional[_builtins.str]):
+    def status(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "status", value)
 
     @_builtins.property
     @pulumi.getter
-    def version(self) -> Optional[_builtins.str]:
+    def version(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Elastic stack version.
         """
         return pulumi.get(self, "version")
 
     @version.setter
-    def version(self, value: Optional[_builtins.str]):
+    def version(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "version", value)
 
 
 class GetDeploymentsIntegrationsServerArgsDict(TypedDict):
-    healthy: NotRequired[_builtins.str]
+    healthy: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Overall health status of the resource instances.
     """
-    status: NotRequired[_builtins.str]
+    status: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
     """
-    version: NotRequired[_builtins.str]
+    version: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Elastic stack version.
     """
@@ -8705,13 +8705,13 @@ class GetDeploymentsIntegrationsServerArgsDict(TypedDict):
 @pulumi.input_type
 class GetDeploymentsIntegrationsServerArgs:
     def __init__(__self__, *,
-                 healthy: Optional[_builtins.str] = None,
-                 status: Optional[_builtins.str] = None,
-                 version: Optional[_builtins.str] = None):
+                 healthy: pulumi.Input[Optional[_builtins.str]] = None,
+                 status: pulumi.Input[Optional[_builtins.str]] = None,
+                 version: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str healthy: Overall health status of the resource instances.
-        :param _builtins.str status: Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
-        :param _builtins.str version: Elastic stack version.
+        :param pulumi.Input[_builtins.str] healthy: Overall health status of the resource instances.
+        :param pulumi.Input[_builtins.str] status: Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
+        :param pulumi.Input[_builtins.str] version: Elastic stack version.
         """
         if healthy is not None:
             pulumi.set(__self__, "healthy", healthy)
@@ -8722,51 +8722,51 @@ class GetDeploymentsIntegrationsServerArgs:
 
     @_builtins.property
     @pulumi.getter
-    def healthy(self) -> Optional[_builtins.str]:
+    def healthy(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Overall health status of the resource instances.
         """
         return pulumi.get(self, "healthy")
 
     @healthy.setter
-    def healthy(self, value: Optional[_builtins.str]):
+    def healthy(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "healthy", value)
 
     @_builtins.property
     @pulumi.getter
-    def status(self) -> Optional[_builtins.str]:
+    def status(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
         """
         return pulumi.get(self, "status")
 
     @status.setter
-    def status(self, value: Optional[_builtins.str]):
+    def status(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "status", value)
 
     @_builtins.property
     @pulumi.getter
-    def version(self) -> Optional[_builtins.str]:
+    def version(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Elastic stack version.
         """
         return pulumi.get(self, "version")
 
     @version.setter
-    def version(self, value: Optional[_builtins.str]):
+    def version(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "version", value)
 
 
 class GetDeploymentsKibanaArgsDict(TypedDict):
-    healthy: NotRequired[_builtins.str]
+    healthy: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Overall health status of the resource instances.
     """
-    status: NotRequired[_builtins.str]
+    status: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
     """
-    version: NotRequired[_builtins.str]
+    version: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     Elastic stack version.
     """
@@ -8774,13 +8774,13 @@ class GetDeploymentsKibanaArgsDict(TypedDict):
 @pulumi.input_type
 class GetDeploymentsKibanaArgs:
     def __init__(__self__, *,
-                 healthy: Optional[_builtins.str] = None,
-                 status: Optional[_builtins.str] = None,
-                 version: Optional[_builtins.str] = None):
+                 healthy: pulumi.Input[Optional[_builtins.str]] = None,
+                 status: pulumi.Input[Optional[_builtins.str]] = None,
+                 version: pulumi.Input[Optional[_builtins.str]] = None):
         """
-        :param _builtins.str healthy: Overall health status of the resource instances.
-        :param _builtins.str status: Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
-        :param _builtins.str version: Elastic stack version.
+        :param pulumi.Input[_builtins.str] healthy: Overall health status of the resource instances.
+        :param pulumi.Input[_builtins.str] status: Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
+        :param pulumi.Input[_builtins.str] version: Elastic stack version.
         """
         if healthy is not None:
             pulumi.set(__self__, "healthy", healthy)
@@ -8791,38 +8791,38 @@ class GetDeploymentsKibanaArgs:
 
     @_builtins.property
     @pulumi.getter
-    def healthy(self) -> Optional[_builtins.str]:
+    def healthy(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Overall health status of the resource instances.
         """
         return pulumi.get(self, "healthy")
 
     @healthy.setter
-    def healthy(self, value: Optional[_builtins.str]):
+    def healthy(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "healthy", value)
 
     @_builtins.property
     @pulumi.getter
-    def status(self) -> Optional[_builtins.str]:
+    def status(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Resource kind status. Can be one of `initializing`, `stopping`, `stopped`, `rebooting`, `restarting`.
         """
         return pulumi.get(self, "status")
 
     @status.setter
-    def status(self, value: Optional[_builtins.str]):
+    def status(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "status", value)
 
     @_builtins.property
     @pulumi.getter
-    def version(self) -> Optional[_builtins.str]:
+    def version(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         Elastic stack version.
         """
         return pulumi.get(self, "version")
 
     @version.setter
-    def version(self, value: Optional[_builtins.str]):
+    def version(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "version", value)
 
 

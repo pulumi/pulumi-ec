@@ -291,17 +291,17 @@ def get_deployments(apms: Optional[Sequence[Union['GetDeploymentsApmArgs', 'GetD
         return_count=pulumi.get(__ret__, 'return_count'),
         size=pulumi.get(__ret__, 'size'),
         tags=pulumi.get(__ret__, 'tags'))
-def get_deployments_output(apms: pulumi.Input[Optional[Optional[Sequence[Union['GetDeploymentsApmArgs', 'GetDeploymentsApmArgsDict', 'outputs.GetDeploymentsApmResult']]]]] = None,
-                           deployment_template_id: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                           elasticsearches: pulumi.Input[Optional[Optional[Sequence[Union['GetDeploymentsElasticsearchArgs', 'GetDeploymentsElasticsearchArgsDict', 'outputs.GetDeploymentsElasticsearchResult']]]]] = None,
-                           enterprise_searches: pulumi.Input[Optional[Optional[Sequence[Union['GetDeploymentsEnterpriseSearchArgs', 'GetDeploymentsEnterpriseSearchArgsDict', 'outputs.GetDeploymentsEnterpriseSearchResult']]]]] = None,
-                           healthy: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                           integrations_servers: pulumi.Input[Optional[Optional[Sequence[Union['GetDeploymentsIntegrationsServerArgs', 'GetDeploymentsIntegrationsServerArgsDict', 'outputs.GetDeploymentsIntegrationsServerResult']]]]] = None,
-                           kibanas: pulumi.Input[Optional[Optional[Sequence[Union['GetDeploymentsKibanaArgs', 'GetDeploymentsKibanaArgsDict', 'outputs.GetDeploymentsKibanaResult']]]]] = None,
-                           name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                           name_prefix: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                           size: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                           tags: pulumi.Input[Optional[Optional[Mapping[str, _builtins.str]]]] = None,
+def get_deployments_output(apms: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetDeploymentsApmArgs', 'GetDeploymentsApmArgsDict', 'outputs.GetDeploymentsApmResult']]]]] = None,
+                           deployment_template_id: pulumi.Input[Optional[_builtins.str]] = None,
+                           elasticsearches: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetDeploymentsElasticsearchArgs', 'GetDeploymentsElasticsearchArgsDict', 'outputs.GetDeploymentsElasticsearchResult']]]]] = None,
+                           enterprise_searches: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetDeploymentsEnterpriseSearchArgs', 'GetDeploymentsEnterpriseSearchArgsDict', 'outputs.GetDeploymentsEnterpriseSearchResult']]]]] = None,
+                           healthy: pulumi.Input[Optional[_builtins.str]] = None,
+                           integrations_servers: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetDeploymentsIntegrationsServerArgs', 'GetDeploymentsIntegrationsServerArgsDict', 'outputs.GetDeploymentsIntegrationsServerResult']]]]] = None,
+                           kibanas: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetDeploymentsKibanaArgs', 'GetDeploymentsKibanaArgsDict', 'outputs.GetDeploymentsKibanaResult']]]]] = None,
+                           name: pulumi.Input[Optional[_builtins.str]] = None,
+                           name_prefix: pulumi.Input[Optional[_builtins.str]] = None,
+                           size: pulumi.Input[Optional[_builtins.int]] = None,
+                           tags: pulumi.Input[Optional[Mapping[str, pulumi.Input[_builtins.str]]]] = None,
                            opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetDeploymentsResult]:
     """
     Use this data source to retrieve a list of IDs for the deployment and resource kinds, based on the specified query.
